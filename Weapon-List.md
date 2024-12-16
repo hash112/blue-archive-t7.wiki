@@ -9,6 +9,10 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 * Desert Eagle (Iochi Mari)
 * Mini-Uzi (Yutori Natsu)
+* Scar-H (Ibaragi Yoshimi)
+* FAMAS (Ichinose Asuna)
+* Tar-21 (Utazumi Sakurako)
+* M1014 (Takanashi Hoshino)
 * Model 1887 (Aomori Mine)
 
 ### Black Ops
@@ -23,14 +27,18 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 ### Modern Warfare 3
 
+* Scar-L (Endou Shimiko)
 * M60E4 (Kurosaki Koyuki)
+* M320 GLM (Hanaoka Yuzu)
 
 ### Black Ops II
 
 * M27 (Kagami Chihiro)
+* MP7 (Aikiyo Fuuka)
 * Skorpion Evo (Hakari Atsuko)
 * Remington 870 (Chidori Michiru)
 * War Machine (Waraku Chise)
+* Death Machine (Toyomi Kotori)
 
 ### Advanced Warfare
 
@@ -44,7 +52,10 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 ### World War II
 
+* Type100 (Kuda Izuna)
 * MG42 (Sorasaki Hina)
+* Bren (Kyouyama Kazusa)
+* Mosin-Nagant (Kasumizawa Miyu)
 * Type 38 (Kosaka Wakamo)
 
 ### Black Ops 4
@@ -53,6 +64,7 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 ### Modern Warfare (2019)
 
+* Renetti (Yakushi Saya)
 * Grau 5.56 (Sunaookami Shiroko)
 * Kar98k (Shiromi Iori)
 

@@ -57,7 +57,7 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 * Type100 (Kuda Izuna)
 
-<img src="https://github.com/user-attachments/assets/27c9ada5-937e-4e56-8776-23df9352dc0a" alt="Kotori" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/27c9ada5-937e-4e56-8776-23df9352dc0a" alt="Hina" height="128" width="256">
 
 * Bren (Kyouyama Kazusa)
 * Mosin-Nagant (Kasumizawa Miyu)

@@ -5,6 +5,10 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 * G3 (Saiba Momoi)
 
+### Call of Duty: World at War
+
+* PPSh-41 (Ikekura Marina)
+
 ### Modern Warfare 2
 
 <img src="https://github.com/user-attachments/assets/27e6653b-0186-4b3e-bcf3-87bdaeb87c31" alt="Mari" height="128" width="256">
@@ -49,6 +53,7 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 ### Black Ops III (Replaces default pap model)
 
+* Bloodhound (Nakatsukasa Kirino)
 * Mauser c96 (Hinomiya Chinatsu)
 * StG-44 (Akashi Junko)
 * Death Machine [Power-up] (Izayoi Nonomi)
@@ -69,6 +74,7 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 ### Modern Warfare (2019)
 
+* X16 (Ogata Kanna)
 * Renetti (Yakushi Saya)
 * Grau 5.56 (Sunaookami Shiroko)
 * Kar98k (Shiromi Iori)

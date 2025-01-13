@@ -22,3 +22,4 @@
 
 <img src="https://static.wikia.nocookie.net/blue-archive/images/d/de/Hoshino_Icon.png/revision/latest?cb=20221128153020" alt="Takanashi Hoshino" height="150px" width="175px"/>
 <img src="https://static.wikia.nocookie.net/blue-archive/images/0/09/Yuzu_Icon.png/revision/latest?cb=20210514141630" alt="Hanaoka Yuzu" height="150px" width="175px"/>
+<img src="https://static.wikia.nocookie.net/blue-archive/images/b/ba/Kanna_Icon.png/revision/latest?cb=20220325110125" alt="Ogata Kanna" height="150px" width="175px"/>

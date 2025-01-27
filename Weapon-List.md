@@ -3,11 +3,11 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 ### Call of Duty 4: Modern Warfare
 
-* G3 (Saiba Momoi)
+<img src="https://github.com/user-attachments/assets/3254c5fe-d855-487f-aa26-f600e119a50a" alt="Momoi" height="128" width="256">
 
 ### Call of Duty: World at War
 
-* PPSh-41 (Ikekura Marina)
+<img src="https://github.com/user-attachments/assets/e545c28c-2bbd-4639-abe2-bfbe9b29cb66" alt="Marina" height="128" width="256">
 
 ### Modern Warfare 2
 
@@ -31,55 +31,50 @@ Ports were made by [Skye](https://www.ugx-mods.com/forum/full-weapons/84/skyes-w
 
 ### Modern Warfare 3
 
-* Scar-L (Endou Shimiko)
-* M60E4 (Kurosaki Koyuki)
-* M320 GLM (Hanaoka Yuzu)
+<img src="https://github.com/user-attachments/assets/cfb3290c-be55-45ab-b077-a08cdfb349d8" alt="Shimiko" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/a2fa333e-bf2f-4e93-a437-ab387d46072f" alt="Koyuki" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/bfb1de49-1a56-4988-be41-a10651759da9" alt="Yuzu" height="128" width="256">
 
 ### Black Ops II
 
-* M27 (Kagami Chihiro)
-
+<img src="https://github.com/user-attachments/assets/815b8ce1-7197-4731-986f-47e0fe73149c" alt="Chihiro" height="128" width="256">
 <img src="https://github.com/user-attachments/assets/7d742ead-8192-4067-a4f0-a38ea0c38151" alt="Fuuka" height="128" width="256">
-
-* Skorpion Evo (Hakari Atsuko)
-* Remington 870 (Chidori Michiru)
-* War Machine (Waraku Chise)
-
+<img src="https://github.com/user-attachments/assets/540ddbea-0c27-4fae-9549-7c99eac3edfb" alt="Atsuko" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/041e5a70-9444-41f4-8115-aa031f0feef8" alt="Michiru" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/09de0c96-d36d-4682-b016-77d166873703" alt="Chise" height="128" width="256">
 <img src="https://github.com/user-attachments/assets/838b2cff-4826-4e2b-b434-99f718463091" alt="Kotori" height="128" width="256">
 
 ### Advanced Warfare
 
-* KF5 (Hayase Yuuka)
+<img src="https://github.com/user-attachments/assets/4068cb8b-695a-427c-a7b8-c991415465c1" alt="Yuuka" height="128" width="256">
 
 ### Black Ops III (Replaces default pap model)
 
-* Bloodhound (Nakatsukasa Kirino)
-* Mauser c96 (Hinomiya Chinatsu)
-* StG-44 (Akashi Junko)
-* Death Machine [Power-up] (Izayoi Nonomi)
+<img src="https://github.com/user-attachments/assets/3aa38640-c08c-4ada-bb21-ec965f6fa9e8" alt="Kirino" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/9d784514-b6da-4195-83d2-65de506e7ced" alt="Chinatsu" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/3ebb8544-1f14-45a5-a630-c1d181f71294" alt="Junko" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/7e342afc-4339-4baa-be13-605ba7ddef8d" alt="Nonomi" height="128" width="256">
 
 ### World War II
 
-* Type100 (Kuda Izuna)
-
+<img src="https://github.com/user-attachments/assets/b937183e-77c4-4117-afe5-284479d8ebdf" alt="Izuna" height="128" width="256">
 <img src="https://github.com/user-attachments/assets/27c9ada5-937e-4e56-8776-23df9352dc0a" alt="Hina" height="128" width="256">
-
-* Bren (Kyouyama Kazusa)
-* Mosin-Nagant (Kasumizawa Miyu)
-* Type 38 (Kosaka Wakamo)
+<img src="https://github.com/user-attachments/assets/1e15a300-204c-4f7b-90f8-d66b3eb8c0fc" alt="Kazusa" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/838a4ace-51fe-45b0-925e-cb674d64777b" alt="Miyu" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/2a7a0438-a62b-47cd-a5c1-44dbe50fb7c7" alt="Wakamo" height="128" width="256">
 
 ### Black Ops 4
 
-* Vendetta (Nemugaki Fubuki)
+<img src="https://github.com/user-attachments/assets/967c1752-9113-4a75-9f32-2c19b06826db" alt="Fubuki" height="128" width="256">
 
 ### Modern Warfare (2019)
 
-* X16 (Ogata Kanna)
-* Renetti (Yakushi Saya)
-* Grau 5.56 (Sunaookami Shiroko)
-* Kar98k (Shiromi Iori)
+<img src="https://github.com/user-attachments/assets/78480042-db61-4a29-8ab8-692720691666" alt="Kanna" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/e0a6ac85-4514-4c3b-ae83-8fc08edf95df" alt="Saya" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/ef0e8f9a-4ccc-4783-b846-287840f100fb" alt="Shiroko" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/7ea283e7-6274-4334-a2cc-7a16368ad7a6" alt="Iori" height="128" width="256">
 
 ### Black Ops: Cold War
 
-* Hauer 77 (Kawawa Shizuko)
-* M79 (Himuro Sena)
+<img src="https://github.com/user-attachments/assets/5462ecdb-10ac-4fd6-a02a-e72539b8e1d7" alt="Shizuko" height="128" width="256">
+<img src="https://github.com/user-attachments/assets/62645c42-4092-411e-bb0c-00ccb3c5c519" alt="Sena" height="128" width="256">
